@@ -37,9 +37,8 @@ Netflix Movies and TV Shows dataset (`Dataset.csv`).
 The analysis identifies the total number and percentage of Movies and TV Shows available in the dataset and determines which content type is more common.
 
 ## Project Files
-- `Task_2_Content_Analysis.ipynb` – Jupyter Notebook containing the complete analysis.
+- `Content_Analysis.ipynb` – Jupyter Notebook containing the complete analysis.
 - `Netflix_Dashboard.png` – Combined dashboard visualization.
-- `Dataset.csv` – Dataset used for analysis (if redistribution is permitted).
 
 ## Conclusion
 This project provides insights into Netflix's content distribution using Python data analysis and visualization libraries.
